@@ -1,0 +1,12 @@
+1 PulseRifle Energy 35 30 80 Burn
+2 RailGun Kinetic 50 10 100 Critical
+3 MedInjector Energy 15 5 10 Heal
+4 HeavyCannon Explosive 45 20 60 Shock
+5 PlasmaCarbine Energy 40 25 70 Burn
+6 LongShot Kinetic 55 8 100 Critical
+7 NanoHealer Energy 10 6 10 Heal
+8 TitanBlaster Explosive 50 15 50 Stun
+
+
+
+#format ID Name Type BaseDamage Ammo Range SpecialEffect

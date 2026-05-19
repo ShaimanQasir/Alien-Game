@@ -1,0 +1,6 @@
+SafeZone Health+10 Stamina+10
+RadiationField Health-15
+SupplyStation Ammo+5
+CliffArea FallDamage50
+Swamp Stamina-5
+Volcano Health-30

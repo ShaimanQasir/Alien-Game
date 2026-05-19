@@ -1,0 +1,13 @@
+Grax Basic 90 20 25 None
+Ravor Hunter 110 30 40 CriticalStrike
+Zylox Elite 150 45 50 PoisonSpit
+Morvax Boss 200 50 60 NeuroShock
+Scree Basic 80 18 20 None
+Talrex Hunter 120 28 35 CriticalStrike
+Velgor Elite 160 48 55 PoisonSpit
+Karnox Boss 190 50 60 NeuroShock
+
+
+
+
+Format: Name Type Health AttackPower Aggression SpecialAbility

@@ -1,0 +1,8 @@
+John Soldier 120 90 50 1 1
+Ava Sniper 80 70 30 2 3
+Mason Medic 100 100 40 3 2
+Riley Tank 150 80 70 4 4
+Noah Soldier 110 95 40 5 1
+Lia Sniper 75 60 25 6 3
+Zane Medic 95 100 35 7 2
+Harper Tank 145 85 65 8 4

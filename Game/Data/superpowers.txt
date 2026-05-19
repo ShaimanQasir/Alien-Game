@@ -1,0 +1,4 @@
+1 Heal RestoreHealth 20-25
+2 Boost ShieldBoost 15-20
+3 Fury ExtraAttack 20-30
+4 Shockwave AreaDamage 15-25
